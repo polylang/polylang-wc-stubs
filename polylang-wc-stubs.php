@@ -6776,9 +6776,9 @@ namespace {
      *
      * @since 0.1
      *
-     * @param string $tag      Hook name.
-     * @param array  $method   [0] => class name, [1] => method name.
-     * @param int    $priority Hook priority, defaults to 10.
+     * @param string                      $tag      Hook name.
+     * @param array{class-string, string} $method   [0] => class name, [1] => method name.
+     * @param int                         $priority Hook priority, defaults to 10.
      * @return void
      */
     function pll_remove_anonymous_object_filter($tag, $method, $priority = 10)
@@ -6791,9 +6791,9 @@ namespace {
      *
      * @since 0.1
      *
-     * @param string $tag      Hook name.
-     * @param array  $method   [0] => class name, [1] => method name.
-     * @param int    $priority Hook priority, defaults to 10.
+     * @param string                      $tag      Hook name.
+     * @param array{class-string, string} $method   [0] => class name, [1] => method name.
+     * @param int                         $priority Hook priority, defaults to 10.
      * @return object|null
      */
     function pll_get_anonymous_object_from_filter($tag, $method, $priority = 10)
