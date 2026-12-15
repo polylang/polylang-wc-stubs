@@ -6151,6 +6151,23 @@ namespace {
         {
         }
         /**
+         * Limits Product Filters taxonomy counts to the terms of the current language.
+         *
+         * WooCommerce counts terms on listed products regardless of language, while the hierarchy map only lists terms for the current language.
+         * Counts for other languages, or for terms without a language, are removed, so WooCommerce hides the taxonomy filter rather than triggering a fatal error.
+         *
+         * @since 2.3.1
+         *
+         * @param mixed  $results     Term counts, with term IDs as keys.
+         * @param string $filter_type Filter type.
+         * @param array  $query_vars  Query vars of the product query.
+         * @param array  $extra       Extra data, including the taxonomy name for taxonomy filters.
+         * @return mixed
+         */
+        public function filter_taxonomy_counts($results, $filter_type, $query_vars, $extra)
+        {
+        }
+        /**
          * Ensures the order language is set correctly.
          *
          * @since 2.2
